@@ -1,33 +1,32 @@
 {
 
-"version"     :  "1.3.0"                                            ,
-"packagesDir" :  ".lake/packages"                                   ,
-"packages"    :  [
+"version"              :  "1.3.0"                                                     ,
+"packagesDir"          :  ".lake/packages"                                            ,
 
+    
+"packages"             :  [
     {
-        "url"          :  "https://github.com/leanprover-community/mathlib4" ,
-        "type"         :  "git"                                               ,
-        "subDir"       :   null                                                ,
-        "scope"        :  "leanprover-community"                              ,
-        "rev"          :  "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"          ,
-        "name"         :  "mathlib"                                      ,
-        "manifestFile" :  "lake-manifest.json"                           ,
+        "url"          :  "https://github.com/leanprover-community/mathlib4"          ,
+        "type"         :  "git"                                                       ,
+        "subDir"       :   null                                                       ,
+        "scope"        :  "leanprover-community"                                      ,
+        "rev"          :  "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"                  ,
+        "name"         :  "mathlib"                                                   ,
+        "manifestFile" :  "lake-manifest.json"                                        ,
         "inputRev"     :  "v4.36.0",
         "inherited"    :   false,
-        "configFile"   :  "lakefile.lean" } ,
-
+        "configFile"   :  "lakefile.lean" }                                           ,
     {
-        "url"          :  "https://github.com/leanprover-community/plausible" ,
-        "type"         :  "git"                                               ,
-        "subDir"       :   null                                               ,
-        "scope"        :  "leanprover-community"                              ,
-        "rev"          :  "054b228ce0ac61d767c6e71ba73a24728f191b72"          ,
-        "name"         :  "plausible"                                         ,
-        "manifestFile" :  "lake-manifest.json"                                ,
-        "inputRev"     :  "main"                                              ,
-        "inherited"    :   true                                               ,
-        "configFile"   :  "lakefile.toml" }                                   ,
-
+        "url"          :  "https://github.com/leanprover-community/plausible"         ,
+        "type"         :  "git"                                                       ,
+        "subDir"       :   null                                                       ,
+        "scope"        :  "leanprover-community"                                      ,
+        "rev"          :  "054b228ce0ac61d767c6e71ba73a24728f191b72"                  ,
+        "name"         :  "plausible"                                                 ,
+        "manifestFile" :  "lake-manifest.json"                                        ,
+        "inputRev"     :  "main"                                                      ,
+        "inherited"    :   true                                                       ,
+        "configFile"   :  "lakefile.toml" }                                           ,
     {
         "url"          :  "https://github.com/leanprover-community/LeanSearchClient"  ,
         "type"         :  "git"                                                       ,
@@ -39,7 +38,6 @@
         "inputRev"     :  "main"                                                      ,
         "inherited"    :   true                                                       ,
         "configFile"   :  "lakefile.toml" }                                           ,
-    
     {
         "url"          :  "https://github.com/leanprover-community/import-graph"      ,
         "type"         :  "git"                                                       ,
@@ -51,9 +49,9 @@
         "inputRev": "main",
         "inherited": true,
         "configFile": "lakefile.toml"},
-    
-  {"url": "https://github.com/leanprover-community/ProofWidgets4",
-   "type": "git",
+    {
+        "url": "https://github.com/leanprover-community/ProofWidgets4",
+        "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
    "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
@@ -101,15 +99,15 @@
         "type": "git",
         "subDir": null,
         "scope": "leanprover",
-        "rev": "50810f72af7618bee62fe9800dc26e806c188703"  ,
+        "rev": "50810f72af7618bee62fe9800dc26e806c188703"     ,
         "name": "Cli",
-        "manifestFile" :  "lake-manifest.json"             ,
+        "manifestFile" :  "lake-manifest.json"                ,
         "inputRev"     :  "v4.36.0",
         "inherited"    :   true,
         "configFile"   :  "lakefile.toml" }]                  ,
     
-"name"           :  "UNNAMED",
-"lakeDir"        :  ".lake",
-"fixedToolchain" :   false
+"name"                 :  "UNNAMED"                           ,
+"lakeDir"              :  ".lake"                             ,
+"fixedToolchain"       :   false
 
 }
