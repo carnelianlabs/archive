@@ -3,7 +3,7 @@
 Copyright 2026 Yerem Park. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Reader's Edition, Version 1.0.0, 2026-12-06
-https://doi.org/10.5281/zenodo.24869159
+(https://doi.org/10.5281/zenodo.24869159 "Zenodo by CERN and OpenAIRE")
 
 All main results are formally verified.
 The accompanying manuscript will be deposited separately.
@@ -39,7 +39,7 @@ Both the manuscript and code are under continuous revision.
 |  RN  |   CATEGORY                               |  STATEMENT                                                                                                                                               |
 | :--: |  :--------:                              |  ---------                                                                                                                                               |
 |  01  |   README.md                              |  Compact Edition 1                                                                                                                                       |
-|  02  |   1_SunSeriesNinetyOverPi.lean           |  Version 1.0.0                                                                                                                                           |
+|  02  |   SunSeriesNinetyOverPi.lean             |  Version 1.0.0                                                                                                                                           |
 |  03  |   LICENSE                                |  Apache 2.0                                                                                                                                              |
 |  04  |   lake-manifest.json                     |  Mathlib v4.36.0 and its eight dependencies, each at a fixed revision                                                                                    |
 |  05  |   lakefile.toml                          |  Lake configuration of the package                                                                                                                       |
