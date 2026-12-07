@@ -9,8 +9,8 @@ All main results are formally verified.
 The accompanying manuscript will be deposited separately.
 Both the manuscript and code are under continuous revision.
 
-
-
+ㅤ
+ㅤ
  ## [1] Metadata
 |  RN  |   ENTRY                                  |  VALUE                                                                                                                                                   |
 | :--: |  :-----:                                 |  -----                                                                                                                                                   |
@@ -34,7 +34,7 @@ Both the manuscript and code are under continuous revision.
 |  16  |   Lemmas                                 |  510                                                                                                                                                     |
 |  17  |   Theorems                               |  18                                                                                                                                                      |
 
-
+ㅤ
  ## [2] Files
 |  RN  |   CATEGORY                               |  STATEMENT                                                                                                                                               |
 | :--: |  :--------:                              |  ---------                                                                                                                                               |
@@ -45,7 +45,7 @@ Both the manuscript and code are under continuous revision.
 |  05  |   lakefile.toml                          |  Lake configuration of the package                                                                                                                       |
 |  06  |   lean-toolchain                         |  Lean v4.36.0                                                                                                                                            |
 
-
+ㅤ
  ## [3] Verification
 |  RN  |   ENTRY                                  |  VALUE                                                                                                                                                   |
 | :--: |  :-----:                                 |  -----                                                                                                                                                   |
@@ -63,7 +63,7 @@ Both the manuscript and code are under continuous revision.
 |      |                                          |  Colloq. Math. 173 (2023), 89–109; arXiv:2009.04379v4                                                                                                    |
 |      |                                          |  https://doi.org/10.4064/cm9017-2-2023                                                                                                                   |
 
-
+ㅤ
  ## [4] Structure of the proof
 |  RN  |  CATEGORY                                |  STATEMENT                                                                                                                                               |
 | :--: |  :--------:                              |  ---------                                                                                                                                               |
