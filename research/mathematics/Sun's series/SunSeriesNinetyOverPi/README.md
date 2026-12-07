@@ -10,7 +10,6 @@ The accompanying manuscript will be deposited separately.
 Both the manuscript and code are under continuous revision.
 
 ㅤ
-ㅤ
  ## [1] Metadata
 |  RN  |   ENTRY                                  |  VALUE                                                                                                                                                   |
 | :--: |  :-----:                                 |  -----                                                                                                                                                   |
@@ -51,17 +50,17 @@ Both the manuscript and code are under continuous revision.
 | :--: |  :-----:                                 |  -----                                                                                                                                                   |
 |  01  |   First Compile                          |  2026-11-30 23:42:08                                                                                                                                     |
 |  02  |   Timezone                               |  Asia/Seoul (UTC+09:00)                                                                                                                                  |
-|      |                                          |                                                                                                                                                          |
+|  ㅤ  |                                          |                                                                                                                                                          |
 |  03  |   Axioms                                 |  propext, Classical.choice, Quot.sound                                                                                                                   |
 |  04  |   Native Axioms                          |  none                                                                                                                                                    |
 |  05  |   sorryAx                                |  none                                                                                                                                                    |
-|      |                                          |                                                                                                                                                          |
+|  ㅤ  |                                          |                                                                                                                                                          |
 |  06  |   Main theorem                           |  ∑ (357 n + 103) C(2n,n) F_n(−324) / 2160^n = 90/π                                                                                                       |
-|      |                                          |  Sun.series_5_1, hasSum_sunSeries_ninety_div_pi_explicit                                                                                                 |
-|      |                                          |                                                                                                                                                          |
+|  ㅤ  |                                          |  Sun.series_5_1, hasSum_sunSeries_ninety_div_pi_explicit                                                                                                 |
+|  ㅤ  |                                          |                                                                                                                                                          |
 |  07  |   Source                                 |  Z.-W. Sun, Some new series for 1/π motivated by congruences,                                                                                            |
-|      |                                          |  Colloq. Math. 173 (2023), 89–109; arXiv:2009.04379v4                                                                                                    |
-|      |                                          |  https://doi.org/10.4064/cm9017-2-2023                                                                                                                   |
+|  ㅤ  |                                          |  Colloq. Math. 173 (2023), 89–109; arXiv:2009.04379v4                                                                                                    |
+|  ㅤ  |                                          |  https://doi.org/10.4064/cm9017-2-2023                                                                                                                   |
 
 ㅤ
  ## [4] Structure of the proof
