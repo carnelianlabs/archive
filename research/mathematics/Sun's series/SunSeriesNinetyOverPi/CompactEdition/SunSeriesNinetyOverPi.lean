@@ -17,7 +17,7 @@ The 2024 paper of van Hoeij, Tsai and Ye likewise counts it among the remaining 
 
 Copyright 2026 Yerem Park. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Reader's Edition, Version 1.0.0, 2026-12-06
+Compact Edition, Version 1.0.0, 2026-12-06
 https://doi.org/10.5281/zenodo.24869159
 
 All main results are formally verified.
