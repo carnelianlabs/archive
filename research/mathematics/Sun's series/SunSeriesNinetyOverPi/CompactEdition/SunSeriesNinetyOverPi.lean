@@ -75,25 +75,25 @@ set_option     maxRecDepth 20000
 variable       {𝕜 : Type*} [RCLike 𝕜]
 
 /- ### [1.2]  Main theorem: ∑ (357k+103)/2160^k C(2k,k) F_k(−324) = 90/π -/
-namespace Sun
-    @[expose] public noncomputable def F (n : ℕ) (x : ℝ) : ℝ :=
+namespace  Sun
+    @[expose] public noncomputable def  F (n : ℕ) (x : ℝ) : ℝ :=
         ∑ k ∈ Finset.range (n + 1), n.choose k * (n + 2 * k).choose (2 * k) * (2 * k).choose k * x ^ (n - k)
-    @[expose] public def Equation_5_1 : Prop :=
+    @[expose] public def  Equation_5_1 : Prop :=
         ∑' k : ℕ, (357 * k + 103) / 2160 ^ k * (2 * k).choose k * F k (-324)  = 90 / π
-    end Sun
+    end  Sun
 
 
 
-/-  ## [ 2 ]  Embargoed until 2026-12-08 -/
-/- ### [2.1]  Embargoed until 2026-12-08 -/
--- Embargoed until 2026-12-08  * approximately 9,000
+/-  ## [ 2 ]  Embargoed until 2026-12-31 -/
+/- ### [2.1]  Embargoed until 2026-12-31 -/
+-- Embargoed until 2026-12-31
 
 
 
 
 
 
-/- ### [X.X]  Approximately 9,000 more lines -/
+/-  ## [ X ]  Approximately 9,000 more lines -/
 -- Embargoed until 2026-12-31
 -- Embargoed until 2026-12-31
 -- Embargoed until 2026-12-31
@@ -111,7 +111,7 @@ namespace Sun
 /-  ## [ XX ]  Proof of the main theorem: four stages remove the six hypotheses of Stage 1 -/
 
 /- ### [XX.X]  Main theorem: ∑ (357k+103)/2160^k C(2k,k) F_k(−324) = 90/π, as in Section 1.2 -/
-namespace Sun
+namespace  Sun
     public theorem  series_5_1 : Equation_5_1 := by
         show ∑' k : ℕ, (357 * k + 103) / 2160 ^ k * (2 * k).choose k * F k (-324) = 90 / π
         rw [← hasSum_sunSeries_ninety_div_pi.tsum_eq]
@@ -120,7 +120,7 @@ namespace Sun
         simp only [F, sunPolynomial, sunPolynomialCoefficient]
         push_cast
         ring
-    end Sun
+    end  Sun
 
 
 
