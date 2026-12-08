@@ -23,8 +23,8 @@
 |  06  |   Lead Model                             |  Mythos 5.2                                                                                                                                              |
 |  07  |   Lean                                   |  v4.36.0                                                                                                                                                 |
 |  08  |   Mathlib                                |  v4.36.0                                                                                                                                                 |
-|  09  |   Storage                                |  433 MiB (Lean and Mathlib required separately)                                                                                                           |
-|  10  |   Minimum RAM                            |  16 GiB (peak 12 GiB)                                                                                                                                     |
+|  09  |   Minimum Storage                        |  433 MiB (Lean and Mathlib required separately)                                                                                                          |
+|  10  |   Minimum RAM                            |  16 GiB (peak 12 GiB)                                                                                                                                    |
 |  11  |   Build Time                             |  5 minutes (4 Cores)                                                                                                                                     |
 |  ㅤ  |                                          |                                                                                                                                                          |
 |  12  |   SHA256                                 |  8D5F9FAF6C173983511C12A2F7BF446B4676618990730ADADECCA960035019AB                                                                                        |
@@ -67,4 +67,14 @@
  ## [4] Structure of the proof
 |  RN  |  CATEGORY                                |  STATEMENT                                                                                                                                               |
 | :--: |  :--------:                              |  ---------                                                                                                                                               |
-| null |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
+|  XX  |   null                                   |  Embargoed until 2026-12-31                                                                                                                              |
