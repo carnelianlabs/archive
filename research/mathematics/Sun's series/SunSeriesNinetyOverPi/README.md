@@ -28,7 +28,7 @@
 |  11  |   Build Time                             |  5 minutes (4 Cores)                                                                                                                                     |
 |  ㅤ  |                                          |                                                                                                                                                          |
 |  12  |   SHA256                                 |  8D5F9FAF6C173983511C12A2F7BF446B4676618990730ADADECCA960035019AB                                                                                        |
-|  13  |   Filename                               |  1_SunSeriesNinetyOverPi.lean                                                                                                                            |
+|  13  |   Filename                               |  SunSeriesNinetyOverPi.lean                                                                                                                              |
 |  14  |   Lines of code                          |  9,459                                                                                                                                                   |
 |  15  |   Definitions                            |  139                                                                                                                                                     |
 |  16  |   Lemmas                                 |  510                                                                                                                                                     |
@@ -40,7 +40,7 @@
 | :--: |  :--------:                              |  ---------                                                                                                                                               |
 |  01  |   README.md                              |  Compact Edition 1                                                                                                                                       |
 |  02  |   LICENSE                                |  Apache 2.0                                                                                                                                              |
-|  03  |   1_SunSeriesNinetyOverPi.lean           |  Version 1.0.0                                                                                                                                           |
+|  03  |   SunSeriesNinetyOverPi.lean             |  Version 1.0.0                                                                                                                                           |
 |  ㅤ  |                                          |                                                                                                                                                          |
 |  04  |   lake-manifest.json                     |  Mathlib v4.36.0 and its eight dependencies, each at a fixed revision                                                                                    |
 |  05  |   lakefile.toml                          |  Lake configuration of the package                                                                                                                       |
