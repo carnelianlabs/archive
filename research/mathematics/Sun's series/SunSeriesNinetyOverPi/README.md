@@ -28,7 +28,7 @@
 |  10  |   Minimum RAM                            |  16 GB (peak 12 GiB)                                                                                                                                     |
 |  11  |   Build Time                             |  5 minutes (4 Cores)                                                                                                                                     |
 |  ㅤ  |                                          |                                                                                                                                                          |
-|  12  |   SHA (Secure Hash)                      |  8D5F9FAF6C173983511C12A2F7BF446B4676618990730ADADECCA960035019AB                                                                                        |
+|  12  |   SHA256                                 |  8D5F9FAF6C173983511C12A2F7BF446B4676618990730ADADECCA960035019AB                                                                                        |
 |  13  |   Filename                               |  1_SunSeriesNinetyOverPi.lean                                                                                                                            |
 |  14  |   Lines of code                          |  9,459                                                                                                                                                   |
 |  15  |   Definitions                            |  139                                                                                                                                                     |
