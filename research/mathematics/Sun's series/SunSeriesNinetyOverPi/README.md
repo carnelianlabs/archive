@@ -39,8 +39,9 @@
 |  RN  |   CATEGORY                               |  STATEMENT                                                                                                                                               |
 | :--: |  :--------:                              |  ---------                                                                                                                                               |
 |  01  |   README.md                              |  Compact Edition 1                                                                                                                                       |
-|  02  |   1_SunSeriesNinetyOverPi.lean           |  Version 1.0.0                                                                                                                                           |
-|  03  |   LICENSE                                |  Apache 2.0                                                                                                                                              |
+|  02  |   LICENSE                                |  Apache 2.0                                                                                                                                              |
+|  03  |   1_SunSeriesNinetyOverPi.lean           |  Version 1.0.0                                                                                                                                           |
+|  ㅤ  |                                          |                                                                                                                                                          |
 |  04  |   lake-manifest.json                     |  Mathlib v4.36.0 and its eight dependencies, each at a fixed revision                                                                                    |
 |  05  |   lakefile.toml                          |  Lake configuration of the package                                                                                                                       |
 |  06  |   lean-toolchain                         |  Lean v4.36.0                                                                                                                                            |
@@ -58,7 +59,6 @@
 |  ㅤ  |                                          |                                                                                                                                                          |
 |  06  |   Main theorem                           |  ∑ (357 n + 103) C(2n,n) F_n(−324) / 2160^n = 90/π                                                                                                       |
 |  ㅤ  |                                          |  Sun.series_5_1, hasSum_sunSeries_ninety_div_pi_explicit                                                                                                 |
-|  ㅤ  |                                          |                                                                                                                                                          |
 |  07  |   Source                                 |  Z.-W. Sun, Some new series for 1/π motivated by congruences,                                                                                            |
 |  ㅤ  |                                          |  Colloq. Math. 173 (2023), 89–109; arXiv:2009.04379v4                                                                                                    |
 |  ㅤ  |                                          |  https://doi.org/10.4064/cm9017-2-2023                                                                                                                   |
