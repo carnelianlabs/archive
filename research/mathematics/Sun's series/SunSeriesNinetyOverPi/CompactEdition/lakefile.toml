@@ -6,7 +6,6 @@ allowNonModules  =    false
 [[lean_lib]]
 roots            =    ["«SunSeriesNinetyOverPi»"]
 name             =    "SunSeriesNinetyOverPi"
-
 srcDir           =    "."
 
 [[require]]
