@@ -9,10 +9,10 @@ Z.-W. Sun conjectured this identity in 2011 and offered a prize for its first ri
 It is listed as open in his 2023 paper in Colloquium Mathematicum.
 The 2024 paper of van Hoeij, Tsai and Ye likewise counts it among the remaining conjectures.
 
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
 
 
 Copyright 2026 Yerem Park. All rights reserved.
@@ -28,35 +28,35 @@ Refer to README for more details.
 
 
 ## Main results
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
 
 
 
 ## Structure of the proof
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
 -/
 
 
@@ -94,15 +94,15 @@ namespace Sun
 
 
 /- ### [X.X]  Approximately 9,000 more lines -/
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08 
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
--- Embargoed until 2026-12-08
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
+-- Embargoed until 2026-12-31
 
 
 
