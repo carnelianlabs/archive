@@ -5,7 +5,7 @@
 |  01  |   Copyright 2026 Yerem Park. All rights reserved.                          |
 |  02  |   Released under Apache 2.0 license as described in the file LICENSE.      |
 |  03  |   Compact Edition, Version 1.0.0, 2026-12-06                               |
-|  04  |   (https://doi.org/10.5281/zenodo.24869159 "Zenodo by CERN and OpenAIRE")  |
+|  04  |   https://doi.org/10.5281/zenodo.24869159                                  |
 |  ㅤ  |                                                                            |
 |  05  |   All main results are formally verified.                                  |
 |  06  |   The accompanying manuscript will be deposited separately.                |
