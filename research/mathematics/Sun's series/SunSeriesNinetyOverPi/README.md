@@ -20,7 +20,6 @@
 |  03  |   Nationality                            |  Republic of Korea                                                                                                                                       |
 |  ㅤ  |                                          |                                                                                                                                                          |
 |  04  |   R&D System                             |  Telos v1.4.160                                                                                                                                          |
-|  05  |   LLM Inference                          |  Integrated                                                                                                                                              |
 |  06  |   Lead Model                             |  Mythos 5.2                                                                                                                                              |
 |  07  |   Lean                                   |  v4.36.0                                                                                                                                                 |
 |  08  |   Mathlib                                |  v4.36.0                                                                                                                                                 |
