@@ -1,0 +1,15 @@
+defaultTargets   =    ["SunSeriesNinetyOverPi"]
+name             =    "SunSeriesNinetyOverPi"
+version          =    "1.0.0"
+allowNonModules  =    false
+
+[[lean_lib]]
+roots            =    ["«SunSeriesNinetyOverPi»"]
+name             =    "SunSeriesNinetyOverPi"
+
+srcDir           =    "."
+
+[[require]]
+name             =    "mathlib"
+scope            =    "leanprover-community"
+rev              =    "v4.36.0"
